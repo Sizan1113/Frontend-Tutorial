@@ -1,11 +1,59 @@
 body{
     background-color: powderblue;
+    margin: 100px;
+    color : rgb(223, 139, 30);
 }
-h1 {
-    color : red;
-}
+
 img {
-    max-width : 50%;
+    /* max-width : 50%; */
+    width : 50rem;
     height : auto ;
     border-radius : 8px; 
+    display: block;
+    
 }
+p{
+    font-size: 12px;
+}
+div {
+  width: 320px;
+  height: 50px;
+  padding: 10px;
+  border: 5px solid gray;
+  margin: 0;
+}
+a{
+    display: inline-block;
+  color: #ffffff;
+  background-color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+a:hover {
+  background-color: #1d4ed8;
+}
+button{
+    padding : 10px 10px;
+}
+#name{
+    color : green;
+}
+h1 {
+    color : navy;
+
+    
+}
+.people{
+    color:brown
+}
+span.highlight{
+    display: inline-block;
+    color : red;
+}
+/* *{
+    background-color: rgb(119, 174, 236);
+} */
