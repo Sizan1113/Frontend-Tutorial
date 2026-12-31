@@ -3,19 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tutorial 2</title>
+    <title>Join MoMo Club - Contact & Signup</title>
     <link rel="stylesheet" href="style1.css">
 </head>
 <body>
-    <h1>Join MoMo Club</h1>
-<form action="/signup" method="POST">
-    <label for="name">Your Name:</label>
-    <input type="text" id="name" name = "name">
-    <label for="email">Email:</label>
-    <input type="email" id = "email" name="email"><br>
 
-    <button type="submit">sign up</button>
-    
-</form>
+    <div class="container">
+        <h1>Join MoMo Club 🥟</h1>
+        <p class="subtitle">Sign up for exclusive deals, secret spicy jhol recipes, and club updates.</p>
+
+        <!-- Note: action points to welcome.html so you can test the second page locally -->
+        <form action="welcome.html" method="GET">
+            
+            <!-- 1. Text Input -->
+            <div class="form-group">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="e.g., Aarav Sharma" required>
+            </div>
+
+            <!-- 2. Email Input -->
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="aarav@example.com" required>
+            </div>
+
+            <!-- 3. Telephone Input -->
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+977 98XXXXXXXX">
+            </div>
+
+            <!-- 4. Radio Inputs -->
+            <div class="form-group">
+                <label>Favorite MoMo Style:</label>
+                <div class="radio-group">
+                    <label class="inline-label">
+                        <input type="radio" name="momo_type" value="steam" checked> Steam
+                    </label>
+                    <label class="inline-label">
+                        <input type="radio" name="momo_type" value="kothey"> Kothey
+                    </label>
+                    <label class="inline-label">
+                        <input type="radio" name="momo_type" value="c_momo"> C-MoMo
+                    </label>
+                    <label class="inline-label">
+                        <input type="radio" name="momo_type" value="jhol"> Jhol
+                    </label>
+                </div>
+            </div>
+
+            <!-- Textarea for Contact Message -->
+            <div class="form-group">
+                <label for="message">Dietary Notes or Message:</label>
+                <textarea id="message" name="message" rows="3" placeholder="Tell us your spice tolerance or ask a question..."></textarea>
+            </div>
+
+            <!-- 5. Checkbox Input -->
+            <div class="form-group checkbox-group">
+                <label class="inline-label">
+                    <input type="checkbox" name="newsletter" value="yes" checked> 
+                    Send me weekly MoMo Club discounts!
+                </label>
+            </div>
+
+            <button type="submit" class="btn">Sign Up Now</button>
+        </form>
+    </div>
+
 </body>
 </html>
