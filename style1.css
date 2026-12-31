@@ -1,0 +1,36 @@
+#link{
+display: block;
+width: 200px;
+  color: #ffffff;
+  background-color: #2563eb;
+  font-weight: 600;
+  padding: 1.2rem 1.2rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+#link:hover {
+  background-color: #1d4ed8;
+}
+nav{
+    display : block;
+    flex-direction: column;
+    border:2px solid black;
+    
+    color:aqua;
+    background-color: aliceblue;
+}
+
+.list{
+    color: black;
+}
+img{
+    width : 200px;
+
+}
+span{
+    color: red;
+    display: block;
+}
+#name{
+    color : red;
+}
